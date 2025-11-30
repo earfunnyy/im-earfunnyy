@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+venv/
+.python-version
+.sesskey
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution and packaging files
+build/
+dist/
+*.egg-info/
+.installed.cfg
+
+# Environment variable files (NEVER commit secrets!)
+.env
+.env.*
+.secrets
+
+# AWS SAM (Serverless Application Model) build and deployment artifacts
+.aws-sam/
+samconfig.toml
+
+# IDE files
+.zed/
+
+
+# Operating System Files
+.DS_Store
